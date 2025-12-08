@@ -1,0 +1,5 @@
+
+logistics:
+  common:
+    error:
+      invalid_pincode: कृपया एक मान्य 6-अंकीय पिनकोड दर्ज करें
