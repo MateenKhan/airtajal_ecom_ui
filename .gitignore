@@ -13,9 +13,10 @@
 # next.js
 /.next/
 /out/
+/build/
 
 # production
-/build
+# /build - commented out as we're now using build as our distDir
 
 # misc
 .DS_Store
@@ -28,7 +29,6 @@ yarn-error.log*
 .pnpm-debug.log*
 
 
-
 # vercel
 .vercel
 
@@ -38,10 +38,6 @@ node_modules
 .yarn
 .swc
 dump.rdb
-/test-results/
-/playwright-report/
-/blob-report/
-/playwright/.cache/
 /test-results/
 /playwright-report/
 /blob-report/

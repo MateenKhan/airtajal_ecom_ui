@@ -57,6 +57,8 @@ const nextConfig = {
         : []),
     ],
   },
+  // Specify custom build output directory
+  distDir: 'build',
 }
 
 module.exports = nextConfig
