@@ -13,7 +13,6 @@
 # next.js
 /.next/
 /out/
-/docs/
 
 # production
 # /build - commented out as we're now using build as our distDir
